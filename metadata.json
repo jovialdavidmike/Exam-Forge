@@ -1,0 +1,5 @@
+{
+  "name": "ExamForge",
+  "description": "A fully offline, mobile-friendly JAMB CBT practice application with dark mode, timer, and performance tracking.",
+  "requestFramePermissions": []
+}
